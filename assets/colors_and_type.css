@@ -1,0 +1,348 @@
+/* ============================================================
+   Allopneus Design System — Colors & Type
+   Source: Allopneus Brandbook (official, 2025) + Y26 PowerPoint theme
+   ============================================================ */
+
+/* ---------- Webfonts ---------- */
+/* Official Allopneus brand fonts: Sculpin (display) + Open Sans (body).
+   Local files live in /fonts. JetBrains Mono (code) still loaded from Google. */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ---- Sculpin (display) ---- */
+@font-face {
+  font-family: "Sculpin"; font-style: normal; font-weight: 300; font-display: swap;
+  src: url("fonts/Sculpin-Light.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: italic; font-weight: 300; font-display: swap;
+  src: url("fonts/Sculpin-LightItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/Sculpin-Regular.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("fonts/Sculpin-Italic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: normal; font-weight: 500; font-display: swap;
+  src: url("fonts/Sculpin-Medium.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: italic; font-weight: 500; font-display: swap;
+  src: url("fonts/Sculpin-MediumItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/Sculpin-Bold.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: italic; font-weight: 700; font-display: swap;
+  src: url("fonts/Sculpin-BoldItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: normal; font-weight: 800; font-display: swap;
+  src: url("fonts/Sculpin-Black.otf") format("opentype");
+}
+@font-face {
+  font-family: "Sculpin"; font-style: italic; font-weight: 800; font-display: swap;
+  src: url("fonts/Sculpin-BlackItalic.otf") format("opentype");
+}
+
+/* ---- Open Sans (body) ---- */
+@font-face {
+  font-family: "Open Sans"; font-style: normal; font-weight: 300; font-display: swap;
+  src: url("fonts/OpenSans-Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: italic; font-weight: 300; font-display: swap;
+  src: url("fonts/OpenSans-LightItalic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/OpenSans-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("fonts/OpenSans-Italic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: normal; font-weight: 600; font-display: swap;
+  src: url("fonts/OpenSans-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: italic; font-weight: 600; font-display: swap;
+  src: url("fonts/OpenSans-SemiBoldItalic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/OpenSans-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: italic; font-weight: 700; font-display: swap;
+  src: url("fonts/OpenSans-BoldItalic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: normal; font-weight: 800; font-display: swap;
+  src: url("fonts/OpenSans-ExtraBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Open Sans"; font-style: italic; font-weight: 800; font-display: swap;
+  src: url("fonts/OpenSans-ExtraBoldItalic.ttf") format("truetype");
+}
+
+:root {
+  /* ===========================================================
+     BRAND PALETTE — per Allopneus Brandbook (official)
+     =========================================================== */
+
+  /* --- PRIMARY (couleurs principales du brandbook) ---
+     Le logo s'utilise EXCLUSIVEMENT sur fond blanc, noir ou orange. */
+  --ap-orange:        #FF6900;   /* RGB 255/105/0 — Pantone 1585 C — CMJN 0/80/100/0 */
+  --ap-black:         #000000;   /* Pantone Process Black C — CMJN 0/0/0/100 */
+  --ap-white:         #FFFFFF;
+
+  /* --- SECONDARY (couleurs secondaires du brandbook) --- */
+  --ap-orange-soft:   #FADBC6;   /* "Orange clair" — RGB 250/219/198 — CMJN 0/18/23/0 */
+  --ap-gray-light:    #D2D2D1;   /* "Gris clair" — RGB 210/210/209 — CMJN 0/0/0/20 */
+  --ap-cyan:          #369CA1;   /* "Dark cyan" — RGB 54/156/161 — CMJN 74/18/37/2 */
+  --ap-mint:          #C1E9EB;   /* "Mint green" — RGB 193/233/235 — CMJN 28/0/11/0 */
+
+  /* --- DERIVED WORKING SHADES (not in brandbook, for UI needs) --- */
+  --ap-orange-light:  #FF944B;   /* derived — hover / gradient partner */
+  --ap-orange-wash:   #FFF4EB;   /* derived — lightest wash for zones */
+  --ap-cyan-dark:     #2A7E82;   /* derived — cyan hover / depth */
+  --ap-mint-wash:     #E6F6F7;   /* derived — mint wash */
+
+  /* --- NEUTRALS (extended ramp built around brandbook's gris clair) --- */
+  --ap-ink:           #1A1A1A;   /* softer body */
+  --ap-gray-900:      #2B2B2B;
+  --ap-gray-700:      #575252;
+  --ap-gray-500:      #757070;
+  --ap-gray-400:      #9A9A99;
+  --ap-gray-300:      #D2D2D1;   /* = brandbook gris clair */
+  --ap-gray-200:      #E4E4E3;
+  --ap-gray-100:      #F2F2F2;
+  --ap-gray-50:       #F8F8F8;
+
+  /* Semantic links */
+  --ap-link:          #0563C1;
+  --ap-link-visited:  #954F72;
+
+  /* ===========================================================
+     SEMANTIC TOKENS
+     =========================================================== */
+
+  /* Foreground */
+  --fg-1: var(--ap-black);          /* Primary titles, strong type */
+  --fg-2: var(--ap-ink);            /* Body copy */
+  --fg-3: var(--ap-gray-700);       /* Secondary / meta */
+  --fg-4: var(--ap-gray-500);       /* Muted / captions */
+  --fg-on-orange: var(--ap-white);  /* Text on orange fills */
+  --fg-brand: var(--ap-orange);     /* Accents, highlighted words */
+
+  /* Background */
+  --bg-page:        var(--ap-white);
+  --bg-surface:     var(--ap-white);
+  --bg-muted:       var(--ap-gray-100);
+  --bg-elevated:    var(--ap-gray-50);
+  --bg-brand:       var(--ap-orange);
+  --bg-brand-soft:  var(--ap-orange-soft);
+  --bg-brand-wash:  var(--ap-orange-wash);
+  --bg-dark:        var(--ap-black);
+  /* Secondary accents (from brandbook couleurs secondaires) */
+  --bg-cyan:        var(--ap-cyan);
+  --bg-mint:        var(--ap-mint);
+  --bg-mint-wash:   var(--ap-mint-wash);
+
+  /* Borders */
+  --border-hairline: var(--ap-gray-200);
+  --border-strong:   var(--ap-gray-300);
+  --border-brand:    var(--ap-orange);
+
+  /* Status — derived to stay on-brand (warm, high-contrast) */
+  --ok:       #2E7D32;   /* in-stock / success */
+  --warn:     #F6A61F;   /* low-stock / alerts */
+  --danger:   #D32F2F;   /* errors / out-of-stock */
+  --info:     var(--ap-link);
+
+  /* ===========================================================
+     TYPOGRAPHY
+     =========================================================== */
+
+  /* Font stacks — both display + body are official Allopneus brand fonts.
+     --font-display : Sculpin (Fontfabric), 300–800 w/ italics
+     --font-body    : Open Sans (Steve Matteson), 300/400/600/700/800 w/ italics
+     --font-mono    : JetBrains Mono (code) */
+  --font-display: "Sculpin", "Open Sans", system-ui, sans-serif;
+  --font-body:    "Open Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, "SF Mono", Consolas, monospace;
+
+  /* Weights used across the brand */
+  --fw-light:     300;
+  --fw-regular:   400;
+  --fw-medium:    500;
+  --fw-semibold:  600;
+  --fw-bold:      700;
+  --fw-black:     800;
+
+  /* Type scale — tuned for 1920×1080 slides and responsive web.
+     Body is rem-based; display is clamp() for fluid scale. */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-md:   18px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  40px;
+  --text-4xl:  56px;
+  --text-5xl:  72px;
+  --text-6xl:  96px;
+  --text-hero: clamp(56px, 9vw, 128px);
+
+  --lh-tight:   1.05;
+  --lh-snug:    1.2;
+  --lh-normal:  1.45;
+  --lh-loose:   1.6;
+
+  --tracking-tight:   -0.02em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.04em;
+  --tracking-caps:    0.08em;   /* UPPERCASE eyebrows */
+
+  /* ===========================================================
+     SPACING / RADII / SHADOWS
+     =========================================================== */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --radius-xs:   4px;
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-pill: 999px;
+
+  /* Shadows — subtle, lifted, never drop-shadowy */
+  --shadow-xs: 0 1px 2px rgba(0,0,0,.05);
+  --shadow-sm: 0 2px 6px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md: 0 8px 24px rgba(0,0,0,.08), 0 2px 4px rgba(0,0,0,.04);
+  --shadow-lg: 0 20px 48px rgba(0,0,0,.12), 0 4px 12px rgba(0,0,0,.06);
+  --shadow-brand: 0 10px 28px rgba(255,105,0,.28);
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2,.7,.2,1);
+  --ease-in-out: cubic-bezier(.65,0,.35,1);
+  --dur-fast:   120ms;
+  --dur-base:   200ms;
+  --dur-slow:   320ms;
+}
+
+/* ===========================================================
+   Base type — semantic element styles
+   =========================================================== */
+html { font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  font-weight: var(--fw-regular);
+  color: var(--fg-2);
+  background: var(--bg-page);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-black);
+  font-size: var(--text-5xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--text-4xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  color: var(--fg-1);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h3, .h3 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  font-size: var(--text-2xl);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+  margin: 0;
+}
+
+h4, .h4 {
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+  font-size: var(--text-xl);
+  line-height: var(--lh-snug);
+  color: var(--fg-1);
+  margin: 0;
+}
+
+p, .p {
+  font-size: var(--text-base);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-caps);
+  color: var(--ap-orange);
+}
+
+.caption {
+  font-size: var(--text-xs);
+  color: var(--fg-4);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  font-weight: var(--fw-semibold);
+}
+
+code, kbd, pre, .mono {
+  font-family: var(--font-mono);
+  font-size: .92em;
+}
+
+a { color: var(--ap-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* The brand's signature title treatment — "allopneus dot" */
+.ap-dot::after {
+  content: ".";
+  color: var(--ap-orange);
+}
+
+/* Highlight a single word in brand orange — used on title pages */
+.ap-accent { color: var(--ap-orange); }
